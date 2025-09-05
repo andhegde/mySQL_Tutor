@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MySQL KI Coach</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts - Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f0f4f8; /* Sanftes Hellblau */
+    }
+    .gradient-bg {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+  <div class="bg-white rounded-2xl shadow-xl w-full max-w-2xl overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+    
+    <!-- Header-Bereich mit Icon -->
+    <div class="p-8 gradient-bg text-white text-center">
+      <div class="flex justify-center mb-4">
+        <!-- SVG Icon für eine Datenbank -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4M4 7 M20 7" />
+          <ellipse cx="12" cy="7" rx="8" ry="4" />
+          <path d="M4 12c0 2.21 3.582 4 8 4s8-1.79 8-4" />
+        </svg>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-bold">Dein persönlicher MySQL KI Coach</h1>
+      <p class="mt-2 text-lg opacity-90">Meistere Datenbankabfragen mit KI-Unterstützung</p>
+    </div>
+
+    <!-- Inhaltsbereich mit Erklärung -->
+    <div class="p-8 sm:p-10 text-center">
+      <p class="text-gray-700 text-lg leading-relaxed mb-8">
+        Willkommen bei deinem intelligenten Assistenten für alles rund um MySQL! Egal, ob du Anfänger bist und deine erste Datenbankabfrage schreibst, ein Entwickler, der komplexe Joins optimieren muss, oder ein Admin, der nach subtilen Fehlern sucht – dieser KI-Coach steht dir zur Seite. Er unterstützt dich nicht nur bei Code-Problemen, sondern hilft dir auch dabei, komplexe Aufgaben zu strukturieren und Lösungswege zu entwickeln. Beschreibe einfach dein Ziel oder dein Problem, und du erhältst sofortigen, verständlichen und effizienten Code sowie wertvolle Erklärungen.
+      </p>
+
+      <!-- Zentraler Button -->
+      <button 
+        onclick="window.open('https://g.co/gemini/share/203f2917786e', '_blank')"
+        class="w-full max-w-xs mx-auto gradient-bg text-white font-bold py-4 px-8 rounded-xl shadow-lg transition-all duration-300 ease-in-out transform hover:scale-110 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-purple-300 text-xl"
+      >
+        🚀 Coach jetzt starten
+      </button>
+    </div>
+    
+    <!-- Footer-Bereich -->
+    <div class="bg-gray-50 p-4 text-center">
+      <p class="text-sm text-gray-500">Powered by Gemini AI</p>
+    </div>
+    
+  </div>
+
+</body>
+</html>
+
+
+
